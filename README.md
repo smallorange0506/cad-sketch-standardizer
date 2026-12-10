@@ -141,6 +141,18 @@ python scripts/build.py --spec examples/flange_plate.json --out /tmp/t --strict
 `examples/flange_plate.json` 是一份完整可用的手写 spec（法兰板，1:1，A3），
 既是用法演示，也是回归测试基准。
 
+## 发布到 GitHub
+
+仓库里带了一个一键发布脚本（建远端仓库 + 首次推送，幂等）：
+
+```bash
+GITHUB_USER=你的用户名 GITHUB_TOKEN=ghp_xxx ./push-to-github.sh
+```
+
+可选：`REPO_NAME`（仓库名）、`REPO_PRIVATE=true`（默认公开）、`REPO_DESC`。
+Token 在 https://github.com/settings/tokens 生成，Classic 勾 `repo` 权限即可。
+Token 只用于本次推送的 URL，不会写进 `.git/config`，也不会进仓库。
+
 ## License
 
 MIT
