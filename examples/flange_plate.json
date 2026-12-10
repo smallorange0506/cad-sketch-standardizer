@@ -1,0 +1,222 @@
+{
+  "meta": {
+    "title": "法兰安装板",
+    "drawing_no": "TB-2024-007",
+    "material": "Q235-A",
+    "units": "mm",
+    "paper": "A3",
+    "orientation": "landscape",
+    "scale": "auto",
+    "company": "示例机械有限公司",
+    "designer": "Tabbit",
+    "checker": "",
+    "approver": "",
+    "date": "2026-12-09",
+    "revision": "A",
+    "quantity": "1",
+    "sheet_of": "1/1",
+    "notes": [
+      "未注圆角 R2。",
+      "未注公差按 GB/T 1804-m。",
+      "去除毛刺锐边。",
+      "材料 Q235-A，表面发黑处理。"
+    ]
+  },
+  "entities": [
+    {
+      "id": "OUT1",
+      "type": "rect",
+      "corner1": [
+        0,
+        0
+      ],
+      "corner2": [
+        160,
+        100
+      ],
+      "fillet": [
+        {
+          "at": 0,
+          "radius": 10
+        },
+        {
+          "at": 1,
+          "radius": 10
+        },
+        {
+          "at": 2,
+          "radius": 10
+        },
+        {
+          "at": 3,
+          "radius": 10
+        }
+      ],
+      "layer": "OUTLINE"
+    },
+    {
+      "id": "H1",
+      "type": "circle",
+      "center": [
+        30,
+        30
+      ],
+      "radius": 7.5,
+      "layer": "OUTLINE"
+    },
+    {
+      "id": "H2",
+      "type": "circle",
+      "center": [
+        130,
+        30
+      ],
+      "radius": 7.5,
+      "layer": "OUTLINE"
+    },
+    {
+      "id": "H3",
+      "type": "circle",
+      "center": [
+        30,
+        70
+      ],
+      "radius": 7.5,
+      "layer": "OUTLINE"
+    },
+    {
+      "id": "H4",
+      "type": "circle",
+      "center": [
+        130,
+        70
+      ],
+      "radius": 7.5,
+      "layer": "OUTLINE"
+    },
+    {
+      "id": "BOSS",
+      "type": "circle",
+      "center": [
+        80,
+        50
+      ],
+      "radius": 24,
+      "layer": "OUTLINE"
+    },
+    {
+      "id": "BORE",
+      "type": "circle",
+      "center": [
+        80,
+        50
+      ],
+      "radius": 14,
+      "layer": "OUTLINE"
+    },
+    {
+      "id": "BOLT",
+      "type": "holes_array",
+      "center": [
+        80,
+        50
+      ],
+      "count": 6,
+      "radius": 4,
+      "pitch_radius": 19.5,
+      "start_angle": 90,
+      "layer": "OUTLINE"
+    },
+    {
+      "id": "CLH",
+      "type": "centerline",
+      "start": [
+        80,
+        -8
+      ],
+      "end": [
+        80,
+        108
+      ],
+      "extend": 0,
+      "layer": "CENTER"
+    },
+    {
+      "id": "CLV",
+      "type": "centerline",
+      "start": [
+        -8,
+        50
+      ],
+      "end": [
+        168,
+        50
+      ],
+      "extend": 0,
+      "layer": "CENTER"
+    },
+    {
+      "id": "D1",
+      "type": "dim_linear",
+      "p1": [
+        0,
+        0
+      ],
+      "p2": [
+        160,
+        0
+      ],
+      "base": [
+        0,
+        -22
+      ],
+      "layer": "DIM"
+    },
+    {
+      "id": "D2",
+      "type": "dim_linear",
+      "p1": [
+        0,
+        0
+      ],
+      "p2": [
+        0,
+        100
+      ],
+      "base": [
+        -22,
+        0
+      ],
+      "angle": 90,
+      "layer": "DIM"
+    },
+    {
+      "id": "D3",
+      "type": "dim_linear",
+      "p1": [
+        0,
+        100
+      ],
+      "p2": [
+        30,
+        100
+      ],
+      "base": [
+        0,
+        122
+      ],
+      "layer": "DIM"
+    },
+    {
+      "id": "D4",
+      "type": "dim_diameter",
+      "center": [
+        80,
+        50
+      ],
+      "radius": 24,
+      "angle": 40,
+      "layer": "DIM"
+    }
+  ]
+}

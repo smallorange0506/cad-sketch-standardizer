@@ -1,0 +1,5 @@
+ezdxf>=1.0
+pillow>=9.0
+opencv-python-headless>=4.5
+numpy>=1.21
+pymupdf>=1.23
